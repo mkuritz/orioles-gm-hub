@@ -1,20 +1,12 @@
 {
- "generated": "2026-12-06T07:10:53-05:00",
+ "generated": "2026-12-07T07:11:03-05:00",
  "seasons": {
   "nfl": 2026,
   "mlb": 2026,
   "nhl": 20262027
  },
- "checked": 41,
- "conflicts": [
-  {
-   "src": "roster.json",
-   "sport": "mlb",
-   "player": "Braden Nett",
-   "team": "BAL",
-   "why": "not on BAL live 2026 roster for 2026-12-06"
-  }
- ],
+ "checked": 40,
+ "conflicts": [],
  "unverified": [],
  "stale": [],
  "notes": []
